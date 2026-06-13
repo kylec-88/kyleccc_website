@@ -21,7 +21,7 @@ export default function Home() {
               GitHub
             </a>
             <a className="button" href={`mailto:${profile.email}`}>
-              Email
+              Email Me
             </a>
           </div>
         </div>
@@ -42,7 +42,16 @@ export default function Home() {
             <article className="card" key={item.degree}>
               <h3>{item.school}</h3>
               <p className="strong">{item.degree}</p>
-              <p>{item.detail}</p>
+              <div className="education-details">
+                {item.gpa && (
+                  <p>
+                    <strong>GPA:</strong> {item.gpa}
+                  </p>
+                )}
+                {item.detail.length > 0 && (
+                  <p>{item.detail.join(", ")}</p>
+                )}
+              </div>
             </article>
           ))}
         </div>
@@ -50,7 +59,7 @@ export default function Home() {
 
       <section className="section">
         <div className="section-heading">
-          <p className="eyebrow">Capabilities</p>
+          <p className="eyebrow">Technical Toolkit</p>
           <h2>Skills</h2>
         </div>
 
