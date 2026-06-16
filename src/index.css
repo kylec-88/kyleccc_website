@@ -343,3 +343,26 @@ h1 {
     padding: 52px 6vw;
   }
 }
+
+.diagram-wrapper {
+  margin-top: 22px;
+  padding: 18px;
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+
+  /* no scrolling */
+  overflow: hidden;
+}
+
+.pipeline-diagram {
+  display: block;
+
+  /* fit image inside the card */
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+
+  margin: 0 auto;
+  object-fit: contain;
+}

@@ -73,11 +73,27 @@ export default function CaseStudyPage() {
         </article>
       </div>
 
-      <article className="card viz-placeholder">
-        <p className="eyebrow">Data Visualization Placeholder</p>
-        <h2>Visualization coming soon</h2>
-        <p>{study.visualizationNote}</p>
-      </article>
+      {study.diagram ? (
+        <article className="card diagram-card">
+          <p className="eyebrow">Pipeline Diagram</p>
+          <h2>{study.diagramTitle}</h2>
+          <p>{study.diagramDescription}</p>
+
+          <div className="diagram-wrapper">
+            <img
+              src={`${import.meta.env.BASE_URL}${study.diagram}`}
+              alt={study.diagramTitle}
+              className="pipeline-diagram"
+            />
+          </div>
+        </article>
+      ) : (
+        <article className="card viz-placeholder">
+          <p className="eyebrow">Data Visualization Placeholder</p>
+          <h2>Visualization coming soon</h2>
+          <p>{study.visualizationNote}</p>
+        </article>
+      )}
     </section>
   );
 }

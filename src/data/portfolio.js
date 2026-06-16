@@ -106,22 +106,25 @@ export const caseStudies = {
     company: "Shopee",
     role: "Operations BI / Data Analyst",
     problem:
-      "Counterfeit marketplace listings are difficult to detect because suspicious behavior is not always obvious from product titles, seller information, or item descriptions alone.",
+      "Counterfeit marketplace listings are difficult to detect because suspicious behavior is not always obvious from product titles, shop information, or item descriptions alone.",
     myRole:
-      "I designed an analytical workflow that helped listing operations teams prioritize suspicious listings for review and takedown decisions.",
+      "I designed an analytical workflow using Presto/Trino SQL over Hive/HDFS data tables and collaborated with data scientists and engineers to help listing operations teams prioritize suspicious listings for review.",
     tools: ["SQL", "Python", "Regex", "Presto / Trino", "Hive", "Scheduled Reports"],
     approach: [
-      "Created rule-based detection logic using brand keywords, SKU patterns, and suspicious listing attributes.",
-      "Collaborated with engineers to collect official product price references.",
-      "Compared official prices with marketplace listing prices to generate suspiciousness signals.",
-      "Built reproducible outputs that helped listing agents review high-risk listings more efficiently.",
+      "Created rule-based detection logic using brand keywords, SKU patterns, price gaps, and suspicious listing attributes.",
+      "Collaborated with engineers to collect official product price references and compare them against marketplace listing prices.",
+      "Worked alongside data scientists who explored NLP-based models, including LSTM-style text models, to scan shop and item descriptions for suspicious language patterns.",
+      "Incorporated visual-risk signals from image-based modeling, including CNN-style approaches used to detect suspicious or stock-like seller profile images.",
+      "Built reproducible review-ready outputs that helped listing agents prioritize high-risk listings more efficiently.",
     ],
     output:
-      "The pipeline produced review-ready datasets and reporting outputs that helped operations teams identify suspicious listings in a more structured way.",
+      "The pipeline produced review-ready datasets and reporting outputs that combined rule-based signals, pricing signals, text-based risk patterns, and visual-risk indicators to help operations teams identify suspicious listings in a more structured way.",
     impact:
-      "Improved the reproducibility of counterfeit detection and gave listing agents a clearer prioritization framework for review workflows.",
-    visualizationNote:
-      "Future version: add an anonymized suspicious listing score distribution and category-level risk dashboard.",
+      "Improved the reproducibility of counterfeit detection and helped listing agents prioritize review workflows, contributing to a 15% lift in counterfeit-item detection through structured risk scoring, pricing signals, and cross-functional model support.",
+    diagramTitle: "Counterfeit Detection Pipeline",
+    diagram: "images/shopee-counterfeit-pipeline.png",
+    diagramDescription:
+      "This pipeline combined rule-based detection, pricing signals, text-risk modeling, image-risk modeling, Google Sheets review outputs, and monitoring dashboards for counterfeit volume and upstream data freshness.",
   },
   deloitte: {
     title: "Audit ETL Workflow Automation",
